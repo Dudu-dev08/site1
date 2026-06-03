@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xenofobia: Conscientização e Combate</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #1a1a1a;
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ece9e6 0%, #ffffff 100%);
+    text-align: center;
+    padding: 2rem;
+    animation: fadeIn 2s ease-in-out forwards;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    color: #666;
+    opacity: 0;
+    animation: slideUp 1.5s ease-in-out 0.5s forwards;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+section {
+    margin-bottom: 6rem;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: reveal 1.5s ease-out forwards;
+}
+
+section:nth-child(1) {
+    animation-delay: 1s;
+}
+
+section:nth-child(2) {
+    animation-delay: 1.5s;
+}
+
+section:nth-child(3) {
+    animation-delay: 2s;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.card {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes reveal {
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Xenofobia</h1>
+    <p>Um olhar sobre o preconceito, suas raízes e a necessidade fundamental de construirmos uma sociedade mais acolhedora e igualitária.</p>
+</header>
+
+<div class="container">
+    <section>
+        <h2>O que é?</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Definição</h3>
+                <p>A xenofobia é o medo, a aversão ou o preconceito profundo contra pessoas de outros países ou culturas. Manifesta-se através de atitudes discriminatórias, hostilidade e exclusão social.</p>
+            </div>
+            <div class="card">
+                <h3>Manifestações</h3>
+                <p>Pode ocorrer de forma estrutural, em políticas restritivas e discursos de ódio, ou no cotidiano, através de exclusão velada, agressões verbais e físicas direcionadas a imigrantes e refugiados.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>O Impacto na Sociedade</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Isolamento</h3>
+                <p>Indivíduos que sofrem xenofobia frequentemente enfrentam isolamento social, dificuldades para ingressar no mercado de trabalho e barreiras no acesso a serviços básicos de saúde e educação.</p>
+            </div>
+            <div class="card">
+                <h3>Saúde Mental</h3>
+                <p>A exclusão constante e a hostilidade geram consequências psicológicas severas, contribuindo para altos índices de ansiedade, depressão e perda de identidade cultural entre os grupos afetados.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Como Combater</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Educação e Empatia</h3>
+                <p>O combate começa na desconstrução de estereótipos através da educação. Conhecer a história e a cultura de outros povos estimula a empatia e destrói o medo do desconhecido.</p>
+            </div>
+            <div class="card">
+                <h3>Ação e Denúncia</h3>
+                <p>É fundamental não ser um espectador silencioso. Apoiar políticas públicas de inclusão, acolher pessoas de outras nacionalidades na comunidade e denunciar atos de discriminação são passos essenciais.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>Criado para fins educativos e de conscientização. Todos somos cidadãos do mundo.</p>
+</footer>
+
+</body>
+</html>
